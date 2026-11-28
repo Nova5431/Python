@@ -5,16 +5,21 @@ def sum_divisors(n):
             sum += i
     return sum
 
-
 n = int(input())
 
+pairs = 0
+
 for i in range(2, n + 1):
-    pairs = 0
     b = sum_divisors(i)
     if i == sum_divisors(b) and b > i:
-        pairs +=1
-        print(f'({i}, {b})',end = '')
-    elif pairs > 1:
+        if pairs > 0:
+            print(', ', end='')
+        print(f'({i}, {b})', end='')
+        pairs += 1
+
+
+
+
 
 
 
